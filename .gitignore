@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Env / secrets
+.env
+backend/.env
+frontend/.env
+
+# Build output
+dist/
+frontend/dist/
+coverage/
+*.log
+
+# macOS / IDE
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Misc
+.tmp/

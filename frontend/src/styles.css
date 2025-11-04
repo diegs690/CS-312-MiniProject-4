@@ -1,0 +1,11 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; background: #0b1020; color: #e6ecff; }
+.container { max-width: 900px; margin: 0 auto; padding: 1rem; }
+.nav { display: flex; gap: 1rem; align-items: center; padding: 0.75rem 0; }
+.nav a { color: #c9d8ff; text-decoration: none; }
+.btn { padding: .6rem .9rem; border-radius: 12px; border: 1px solid #33407a; background: #1b2a6b; color: #e6ecff; cursor: pointer; }
+.card { background: #111935; padding: 1rem; border-radius: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+.stack { display: grid; gap: 1rem; }
+.row { display: flex; gap: .5rem; flex-wrap: wrap; }
+.input, textarea { width: 100%; padding: .75rem; border-radius: 12px; border: 1px solid #2a3561; background: #0c1530; color: #e6ecff; }
+.meta { font-size: .9rem; opacity: .85; }
